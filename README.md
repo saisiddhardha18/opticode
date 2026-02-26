@@ -1,0 +1,83 @@
+
+# OptiCode
+
+OptiCode is an intelligent code analysis, review, and refactoring assistant designed to help developers improve code quality, maintainability, and integration across platforms. Built primarily with JavaScript, CSS, and HTML, OptiCode enables fast, reliable, and scalable code evaluation and optimization.
+
+## Features
+
+### Functional Requirements
+- **Code Analysis:** Automatically identify issues, bugs, and vulnerabilities in your codebase.
+- **Code Review:** Get suggestions for improvements, best practices, and alternative implementations.
+- **Code Refactoring:** Receive recommendations for code optimizations and restructuring.
+- **Integration:** Easily integrate OptiCode with existing platforms and workflows.
+- **Customization:** Adapt OptiCode for specific use cases and requirements.
+
+### Non-Functional Requirements
+- **Performance:** Efficient processing for quick results.
+- **Reliability:** Consistent and accurate code reviews.
+- **Scalability:** Designed to handle small to large codebases.
+- **Security:** Protects your code data during analysis and review.
+- **User Experience:** Simple, intuitive interface for code submission and feedback.
+- **Maintainability:** Modular design for easy updates and enhancements.
+- **Compatibility:** Works with a variety of code languages and frameworks.
+- **Cost-Effectiveness:** Leverages free and low-cost APIs for compilation and review.
+
+## Supported Compilation APIs
+
+OptiCode supports integration with several free APIs for compiling and running code:
+
+- **JDoodle:** Free API for compiling and running code in multiple languages.
+- **CodeX-API:** Free API, limited language support and performance.
+- **Sphere Engine Compilers:** Free tier available for multi-language compiling.
+- **OneCompiler:** Free APIs for code execution and embedding code editors.
+
+## AI Integration
+
+OptiCode can leverage advanced AI APIs for code understanding, review, and refactoring:
+
+### Google Gemini API
+- Provides powerful language and code analysis capabilities.
+- Useful for identifying issues, suggesting improvements, and refactoring code.
+- Free usage via Google AI Studio; pay-as-you-go pricing for extended usage.
+- [How to get a Gemini API key](https://cloud.google.com/docs/authentication/api-keys): Create a GCP account, enable Gemini API, and generate a key.
+
+### OpenAI API
+- Offers robust language models for code review and optimization.
+- Free tier available; pay-as-you-go for additional usage.
+- [How to get an OpenAI API key](https://platform.openai.com/account/api-keys): Create an account, generate a key, and manage usage limits.
+
+#### Cost Management Tips
+- Optimize prompts and requests to reduce API usage.
+- Monitor usage and select appropriate models for your needs.
+- Consider using open-source or free alternatives for basic tasks.
+
+## Getting Started
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/aratiabhinav/OptiCode.git
+   ```
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+3. **Configure API keys:**
+   - Add your Gemini and/or OpenAI API keys to the configuration file.
+4. **Run OptiCode:**
+   ```bash
+   npm start
+   ```
+
+## Contributing
+
+We welcome contributions! Please submit issues and pull requests for improvements, bug fixes, and new features.
+
+## License
+
+[MIT License](LICENSE)
+
+## Contact
+
+For questions, support, or collaboration, open an issue or contact the repository owner.
+
+````
